@@ -1,1 +1,2 @@
-# SurvivorGame2d
+# PixelSurvivors
+ 
